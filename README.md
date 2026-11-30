@@ -2,7 +2,7 @@
 
 给普通中兴 F50 的 UFI-TOOLS 高级后台提供新的控制台界面。保留原有设置与插件交互，重新整理导航、配色和布局。
 
-[下载 v1.0.6 安装包（预发布）](https://github.com/weixunkkkkk/f50-ufi-console-ui/releases/tag/v1.0.6) · [更新记录](CHANGELOG.md) · [校验记录](校验记录.md)
+[下载 v1.0.6 正式版](https://github.com/weixunkkkkk/f50-ufi-console-ui/releases/tag/v1.0.6) · [更新记录](CHANGELOG.md) · [校验记录](校验记录.md)
 
 下载 Release 里的 ZIP 压缩包后先解压，再导入中文文件名的 HTML。若直接从仓库下载 HTML，请保留 `F50控制台界面_1.0.6.html` 文件名，不要改名后重复添加。
 
@@ -13,7 +13,7 @@
 ![深色预览](docs/overview-dark.png)
 
 
-适用于普通中兴 F50 的 UFI-TOOLS 高级后台。1.0.6 为预发布，验证范围见[校验记录](校验记录.md)。导入并提交后，重新打开后台会自动加载。各浏览器分别保存浅色、深色与录屏模式偏好。
+适用于普通中兴 F50 的 UFI-TOOLS 高级后台。1.0.6 为正式版，验证范围见[校验记录](校验记录.md)。导入并提交后，重新打开后台会自动加载。各浏览器分别保存浅色、深色与录屏模式偏好。
 
 ## 使用与安装
 
